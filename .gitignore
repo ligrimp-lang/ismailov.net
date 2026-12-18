@@ -1,0 +1,8 @@
+# This repository is public. The notes, the tools and the old Netlify settings stay on the Mac only.
+.DS_Store
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+tools/
+netlify.toml
+_headers
